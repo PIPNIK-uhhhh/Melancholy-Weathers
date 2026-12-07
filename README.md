@@ -6,7 +6,7 @@
 - [Screen Space Shaders by Ascii1457](https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders)
 - [Dark Signal Soundscape Overhaul by Shrike](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition)
 
-# Compatibility
+## Compatibility
 Incompatible with:
 - Any other weather addons (Atmospherics, Project Inverno, Mitchikos Weathers, ETC...)
 - Weather persistence addons
@@ -77,4 +77,14 @@ At the bottom of your modlist:
 - Melancholy Weathers
 ```
 
-## FAQ, Customization and Troubleshooting
+# FAQ / Customization / Troubleshooting
+
+## FAQ
+1. Do I have to re-apply `cfg_load melancholy` for every single game launch?
+`- No, you don't, once you load it once it stays loaded, although you will have to re-apply it if you're updating Melancholy`
+2. Can I change any settings/configs/sss settings?
+`- Yes, feel free to do so, but only after you've loaded the baseline configs (Defaulting all tabs in MCM SSS + `cfg_load melancholy), for your first playthrough I recommend sticking with my configs though, as they're tuned for the inteneded experience`
+3. The rain sounds are too loud, what can I do?
+`- Head into MCM -> Melancholy, and tune them to your liking`
+
+
