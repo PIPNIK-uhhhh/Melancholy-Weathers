@@ -60,7 +60,7 @@ Incompatible with:
   - The extras depend on the rest of your install, for Gamma tick 990 and 992
 4. Head into `ANOMALY\appdata\` and delete the `shaders-cache` folder
 5. Download and install DSSO using MO2 (Don't tick no spoops)
-6. Download and install Melancholy Weathers using MO2
+6. Download and install Melancholy Weathers using MO2 (read fomod instructions carefully)
 7. Launch the game, head into `Mod Configuration Menu`, then into the `SSS` tab, and on ALL tabs press the `default` button, then press `apply`
 8. Go to `main menu -> settings -> visual -> weather` -> make sure that weather persistence is disabled (Melancholy ships its own persistence module)
 9. Open the game console by pressing the tilda key, (~) → type `cfg_load melancholy` and press enter
