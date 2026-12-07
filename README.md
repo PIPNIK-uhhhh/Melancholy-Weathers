@@ -74,6 +74,7 @@ Somewhere in your modlist:
 - SSS
 At the bottom of your modlist:
 - DSSO
-- Melancholy Weathers```
+- Melancholy Weathers
+```
 
 ## FAQ, Customization and Troubleshooting
