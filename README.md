@@ -20,7 +20,7 @@
 3. ES/SSS/BEEFS Shouldn't be at the bottom of your modlist, keep them in their original place, if you're installing on a fresh copy of Vanilla Anomaly - I'm assuming that you know what you're doing
 
 ## Installation
-1. Reinstall Enhanced Shaders, ticking ONLY these modules:
+1. Reinstall `Enhanced Shaders`, ticking ONLY these modules:
   - 01 Enhanced Shaders - PBR
   - Optional - Corrected Cubemaps
   - Optional - Fixed Bloom
