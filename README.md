@@ -7,7 +7,7 @@
 - [Dark Signal Soundscape Overhaul by Shrike](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition)
 
 # Compatibility
-- Incompatible with:
+Incompatible with:
 - Any other weather addons (Atmospherics, Project Inverno, Mitchikos Weathers, ETC...)
 - Weather persistence addons
 - Sound addons other than DSSO
@@ -67,11 +67,12 @@
 
 ## Load order example
 
-```### Somewhere in your modlist:
+```
+Somewhere in your modlist:
 - ES
 - BEEFS
 - SSS
-### At the bottom of your modlist:
+At the bottom of your modlist:
 - DSSO
 - Melancholy Weathers```
 
