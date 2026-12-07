@@ -2,7 +2,9 @@
 *This is the standard installation guide, the Non-SSS installation guide can be found in the Troubleshooting section below*
 
 *[Youtube](https://www.youtube.com/@PIPNI_K)*
+
 *[Ko-fi](https://ko-fi.com/pipnik)*
+
 *Contact through discord: @pipni.k_*
 
 ## Requirements
