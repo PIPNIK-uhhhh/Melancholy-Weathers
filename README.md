@@ -1,5 +1,10 @@
 # Melancholy Weathers by PIPNIK - Installation/Resources
 *This is the standard installation guide, the Non-SSS installation guide can be found in the Troubleshooting section below*
+### My links:
+- https://ko-fi.com/pipnik
+- https://www.youtube.com/@PIPNI_K
+- contact through discord @pipni.k_
+
 ## Requirements
 - [Enhanced Shaders and Color Grading by KennShade](https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-shaders-and-color-grading-for-151)
 - [Beef's Shader Based NVGs by theRealBeef](https://www.moddb.com/mods/stalker-anomaly/addons/beefs-shader-based-nvgs-v10)
