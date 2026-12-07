@@ -139,9 +139,9 @@ ssfx_hud_hemi <- hands/weapon brightness
 5. Skip SSS MCM configs, because obiously you don't have SSS
 6. Input `cfg_load melancholy` into the console (~)
 
-## Credits
+# Credits
 
-# Special thanks(No particular order):
+## Special thanks(No particular order):
 - Sickhowl for writing a huge chunk of scripting for the addon
 - BloodOfSniper for making custom modding tools for my request
 - Huh? for providing modding knowledge and feedback
@@ -152,14 +152,12 @@ ssfx_hud_hemi <- hands/weapon brightness
 - LVutner & Hippobot for feedback and shader knowledge
 - Oflin for huge amounts of playtesting, providing feedback
 
-# Credit also goes to:
-Priler&
-Babaegg
-Frosdan
-SoundTrackJ
-Ascii1457
-
-# Copyright/License
+## Credit also goes to:
+- Priler
+- Babaegg
+- Frosdan
+- SoundTrackJ
+- Ascii1457
 
 # Melancholy Weathers – Copyright and Licensing
 
@@ -206,7 +204,7 @@ The official license does not impose a GPL-like share-alike condition or require
 
 PIPNIK asks people reusing Melancholy Weathers to credit the project and the original creators of reused third-party material, preferably in the receiving project's description or README, and to link to the project credit page:
 
-https://ko-fi.com/pipnik
+https://github.com/PIPNIK-uhhhh/Melancholy-Weathers-by-PIPNIK
 
 This is a separate project attribution request, not a condition imposed by PolyForm. The official license's notice conditions are the ones described above.
 
@@ -233,7 +231,7 @@ Future project licensing changes will be documented separately. The official Pol
 
 For licensing questions or permission requests concerning ARR-protected materials, contact PIPNIK through the official project page:
 
-https://ko-fi.com/pipnik
+https://github.com/PIPNIK-uhhhh/Melancholy-Weathers-by-PIPNIK
 
 ---
 
