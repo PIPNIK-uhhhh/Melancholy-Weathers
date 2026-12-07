@@ -27,7 +27,7 @@ Incompatible with:
 2. Reinstall `Beef's NVGs`, ticking ONLY these modules:
   - Beef's NVGs
   - Beef's NVGs - Patch (Only ES No SSR)
-3. Reinstall `Screen Space Shaders`, ticking ONLY these modules:(skip if using gamma)
+3. Reinstall `Screen Space Shaders`, ticking ONLY these modules: (skip if installing on gamma)
   - 00 - MAIN FILE
   - 00 - MAIN FILE (MV)
   - 00 - PATCH - [ Beefs NVGs ]
