@@ -1,1 +1,78 @@
-# Melancholy-Weathers-by-PIPNIK
+# Melancholy Weathers by PIPNIK installation guide
+
+## Requirements
+- [Enhanced Shaders and Color Grading by KennShade](https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-shaders-and-color-grading-for-151)
+- [Beef's Shader Based NVGs](https://www.moddb.com/mods/stalker-anomaly/addons/beefs-shader-based-nvgs-v10)
+- [Screen Space Shaders by Ascii1457](https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders)
+- [Dark Signal Soundscape Overhaul by Shrike](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition)
+
+# Compatibility
+- Incompatible with:
+- Any other weather addons (Atmospherics, Project Inverno, Mitchikos Weathers, ETC...)
+- Weather persistence addons
+- Sound addons other than DSSO
+- New levels
+- Use custom engine forks at your own risk, I can't guarantee compatibility with every single fork out there
+
+## Preparations
+1. Make sure that you don't have any incompatible addons currently enabled in your modlist
+2. Make sure that all required addons are installed and enabled, if you're playing Gamma you only need to install DSSO
+3. ES/SSS/BEEFS Shouldn't be at the bottom of your modlist, keep them in their original place, if you're installing on a fresh copy of Vanilla Anomaly - I'm assuming that you know what you're doing
+
+## Installation
+1. Reinstall Enhanced Shaders, ticking ONLY these modules:
+  - 01 Enhanced Shaders - PBR
+  - Optional - Corrected Cubemaps
+  - Optional - Fixed Bloom
+2. Reinstall Beef's NVGs, ticking ONLY these modules:
+  - Beef's NVGs
+  - Beef's NVGs - Patch (Only ES No SSR)
+3. Reinstall Screen Space Shaders, ticking ONLY these modules:(skip if using gamma)
+  - 00 - MAIN FILE
+  - 00 - MAIN FILE (MV)
+  - 00 - PATCH - [ Beefs NVGs ]
+  - 00 - PATCH - [ Enhanced Shaders 1.10 ]
+  - 01 - AO
+  - 02 - SSS
+  - 03 - SSR
+  - 04 - SSR WATER
+  - 05 - Rain
+  - 05 - Rain - Footsteps
+  - 05 - Rain - HUD Raindrops
+  - 05 - Rain - Puddles
+  - 06 - Weapons DOF
+  - 07 - Indirect Light
+  - 08 - New Shadows & Light Features
+  - 09 - Interactive Grass
+  - 10 - Wind
+  - 11 - Terrain Upgrade
+  - 50 - PostProcess - LUT
+  - 51 - PostProcess - BLOOM
+  - 52 - PostProcess - Motion Blur
+  - 53 - PostProcess - TAA
+  - 90 - SKY DEBANDING
+  - 91 - FLORA FIXES & IMPROVEMENTS
+  - 92 - FOG
+  - 93 - BLOOD DECALS
+  - 94 - IMPROVED GLOSS & WET SURFACES
+  - 95 - PARALLAX
+  - 96 - GLASS
+  - The extras depend on the rest of your install, for Gamma tick 990 and 992
+4. Head into ANOMALY\appdata\ and delete the shaders-cache folder
+5. Download and install DSSO using MO2 (Don't tick no spoops)
+6. Download and install Melancholy Weathers using MO2
+7. Launch the game, head into Mod Configuration Menu, then into the SSS tab, and on ALL tabs press the default button, then press apply
+8. Go to main menu -> settings -> visual -> weather -> make sure that weather persistence is disabled (Melancholy ships its own persistence module)
+9. Open the game console by pressing the tilda key, (~) → type cfg_load melancholy and press enter
+
+## Load order example
+
+### Somewhere in your modlist:
+- ES
+- BEEFS
+- SSS
+### At the bottom of your modlist:
+- DSSO
+- Melancholy Weathers
+
+## FAQ, Customization and Troubleshooting
