@@ -1,4 +1,4 @@
-# Melancholy Weathers by PIPNIK installation guide
+# Melancholy Weathers by PIPNIK - Installation and Resources
 
 ## Requirements
 - [Enhanced Shaders and Color Grading by KennShade](https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-shaders-and-color-grading-for-151)
