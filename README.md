@@ -160,7 +160,8 @@ ssfx_hud_hemi <- hands/weapon brightness
 - Ascii1457
 
 # Use of AI
-- All use of AI is disclosed in each relevant file as a comment
+- All use of AI is disclosed in each relevant file as a comment(check gamedata/scripts)
+- Generative LLMs were not used at any point for creation of texture/visual assets
 
 # Melancholy Weathers – Copyright and Licensing
 
