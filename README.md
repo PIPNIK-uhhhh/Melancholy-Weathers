@@ -83,7 +83,7 @@ At the bottom of your modlist:
 1. Do I have to re-apply `cfg_load melancholy` for every single game launch?
 `- No, you don't, once you load it once it stays loaded, although you will have to re-apply it if you're updating Melancholy`
 2. Can I change any settings/configs/sss settings?
-`- Yes, feel free to do so, but only after you've loaded the baseline configs (Defaulting all tabs in MCM SSS + `cfg_load melancholy), for your first playthrough I recommend sticking with my configs though, as they're tuned for the inteneded experience`
+`- Yes, feel free to do so, but only after you've loaded the baseline configs (Defaulting all tabs in MCM SSS + cfg_load melancholy), for your first playthrough I recommend sticking with my configs though, as they're tuned for the inteneded experience`
 3. The rain sounds are too loud, what can I do?
 `- Head into MCM -> Melancholy, and tune them to your liking`
 
