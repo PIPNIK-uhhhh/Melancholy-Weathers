@@ -127,7 +127,10 @@ ssfx_hud_hemi <- hands/weapon brightness
 1. I'm crashing with `aaaa_script_fixes_mp.script`
 - First of all, make sure that weather persistence within `main menu -> settings -> visual -> weather` is DISABLED, then download the optional patch and install it below Melancholy, alternatively you can also try creating a new save
 
-2. Can I use Melancholy without SSS?
+2. I used weather editor without actually knowing how to do that, and now my game is broken - help!
+- Open weather editor and press the play button, then make a save and exit the game, delete shaders-cache in ANOMALY/appdata, load back into the save you made and sleep for 25 ingame hours
+
+3. Can I use Melancholy without SSS?
 - Yes, all you need to do is:
 1. Reinstall `Beef's NVG` to include ONLY: `Beefs NVG and Beefs NVG ES no SSR modules`
 2. Reinstall `Enhanced Shaders` to include ONLY: `No PBR, Fixed Bloom and Corrected Cubemaps`
