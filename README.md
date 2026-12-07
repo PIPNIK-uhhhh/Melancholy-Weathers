@@ -113,12 +113,12 @@ ssfx_hud_hemi <- hands/weapon brightness
 ```
 
 2. How can I customize the weather occurence settings / weights?
-
-`1. Inside Melancholy directory go to `/configs/environment/`
-2. open `dynamic_weather_graphs.ltx` in a text editor
-3. occurence weights start at `line 116`, bigger number = bigger chance to occur
-4. make your changes and save the file`
-
+```
+1. Inside Melancholy directory go to /configs/environment/
+2. Open dynamic_weather_graphs.ltx in a text editor
+3. Occurence weights start at line 116, bigger number = bigger chance to occur
+4. Make your changes and save the file
+```
 3. How can I make my own LUT for Melancholy?
 - https://www.youtube.com/watch?v=avjcAQjsBuM
 
