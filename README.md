@@ -80,11 +80,58 @@ At the bottom of your modlist:
 # FAQ / Customization / Troubleshooting
 
 ## FAQ
+
 1. Do I have to re-apply `cfg_load melancholy` for every single game launch?
 `- No, you don't, once you load it once it stays loaded, although you will have to re-apply it if you're updating Melancholy`
+
 2. Can I change any settings/configs/sss settings?
 `- Yes, feel free to do so, but only after you've loaded the baseline configs (Defaulting all tabs in MCM SSS + cfg_load melancholy), for your first playthrough I recommend sticking with my configs though, as they're tuned for the inteneded experience`
+
 3. The rain sounds are too loud, what can I do?
 `- Head into MCM -> Melancholy, and tune them to your liking`
 
+4. Can I use external LUTs with Melancholy?
+`- Yes, although It's not recommended as the high majority of available LUTs are being developed on and for Atmospherics - making them look bad/off when using Melancholy`
 
+## Customization
+
+1. My game is too dark / too bright, what can I do to fix it?
+`- The "r2_tonemap_lowlum" console command acts as a brightness slider for this addon, try it out - if for whatever reason that isn't enough, here's a list of console commands for adjusting brightness:`
+
+```
+r__gamma 
+r__exposure 
+r2_sun_lumscale 
+r2_sun_lumscale_hemi 
+r2_sun_lumscale_amb
+r2_tonemap 
+r2_tonemap_lowlum 
+r2_tonemap_adaptation 
+r2_tonemap_amount
+r2_tonemap_middlegray
+ssfx_hud_hemi <- hands/weapon brightness
+```
+
+2. How can I customize the weather occurence settings / weights?
+
+`1. Inside Melancholy directory go to `/configs/environment/`
+2. open `dynamic_weather_graphs.ltx` in a text editor
+3. occurence weights start at `line 116`, bigger number = bigger chance to occur
+4. make your changes and save the file`
+
+3. How can I make my own LUT for Melancholy?
+- https://www.youtube.com/watch?v=avjcAQjsBuM
+
+## Troubleshooting
+
+1. I'm crashing with `aaaa_script_fixes_mp.script`
+- First of all, make sure that weather persistence within `main menu -> settings -> visual -> weather` is DISABLED, then download the optional patch and install it below Melancholy, alternatively you can also try creating a new save
+
+2. Can I use Melancholy without SSS?
+- Yes, all you need to do is:
+1. Reinstall `Beef's NVG` to include ONLY: `Beefs NVG and Beefs NVG ES no SSR modules`
+2. Reinstall `Enhanced Shaders` to include ONLY: `No PBR, Fixed Bloom and Corrected Cubemaps`
+3. Reinstall Melancholy, choosing the `partial compatibility` module
+4. Delete shaders-cache in `ANOMALY/appdata`
+5. Skip SSS MCM configs, because obiously you don't have SSS
+6. Input `cfg_load melancholy` into the console (~)
