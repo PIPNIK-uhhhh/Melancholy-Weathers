@@ -24,10 +24,10 @@
   - 01 Enhanced Shaders - PBR
   - Optional - Corrected Cubemaps
   - Optional - Fixed Bloom
-2. Reinstall Beef's NVGs, ticking ONLY these modules:
+2. Reinstall `Beef's NVGs`, ticking ONLY these modules:
   - Beef's NVGs
   - Beef's NVGs - Patch (Only ES No SSR)
-3. Reinstall Screen Space Shaders, ticking ONLY these modules:(skip if using gamma)
+3. Reinstall `Screen Space Shaders`, ticking ONLY these modules:(skip if using gamma)
   - 00 - MAIN FILE
   - 00 - MAIN FILE (MV)
   - 00 - PATCH - [ Beefs NVGs ]
@@ -58,21 +58,21 @@
   - 95 - PARALLAX
   - 96 - GLASS
   - The extras depend on the rest of your install, for Gamma tick 990 and 992
-4. Head into ANOMALY\appdata\ and delete the shaders-cache folder
+4. Head into `ANOMALY\appdata\` and delete the `shaders-cache` folder
 5. Download and install DSSO using MO2 (Don't tick no spoops)
 6. Download and install Melancholy Weathers using MO2
-7. Launch the game, head into Mod Configuration Menu, then into the SSS tab, and on ALL tabs press the default button, then press apply
-8. Go to main menu -> settings -> visual -> weather -> make sure that weather persistence is disabled (Melancholy ships its own persistence module)
-9. Open the game console by pressing the tilda key, (~) → type cfg_load melancholy and press enter
+7. Launch the game, head into `Mod Configuration Menu`, then into the `SSS` tab, and on ALL tabs press the `default` button, then press `apply`
+8. Go to `main menu -> settings -> visual -> weather` -> make sure that weather persistence is disabled (Melancholy ships its own persistence module)
+9. Open the game console by pressing the tilda key, (~) → type `cfg_load melancholy` and press enter
 
 ## Load order example
 
-### Somewhere in your modlist:
+```### Somewhere in your modlist:
 - ES
 - BEEFS
 - SSS
 ### At the bottom of your modlist:
 - DSSO
-- Melancholy Weathers
+- Melancholy Weathers```
 
 ## FAQ, Customization and Troubleshooting
