@@ -159,6 +159,9 @@ ssfx_hud_hemi <- hands/weapon brightness
 - SoundTrackJ
 - Ascii1457
 
+## Use of AI
+- All use of AI is disclosed in each relevant file as a comment
+
 # Melancholy Weathers – Copyright and Licensing
 
 **Project:** Melancholy Weathers  
