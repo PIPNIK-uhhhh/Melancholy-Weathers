@@ -1,8 +1,8 @@
 # Melancholy Weathers by PIPNIK - Installation/Resources
 *This is the standard installation guide, the Non-SSS installation guide can be found in the Troubleshooting section below*
 ### My links:
-- https://ko-fi.com/pipnik
 - https://www.youtube.com/@PIPNI_K
+- https://ko-fi.com/pipnik
 - contact through discord @pipni.k_
 
 ## Requirements
