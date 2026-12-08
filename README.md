@@ -1,5 +1,7 @@
 # Melancholy Weathers by PIPNIK - Official modpage
 
+![Thumbnail](thumbnail.gif)
+
 *[Youtube](https://www.youtube.com/@PIPNI_K)*
 
 *[Ko-fi](https://ko-fi.com/pipnik)*
