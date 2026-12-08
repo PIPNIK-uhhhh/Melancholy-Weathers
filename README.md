@@ -1,4 +1,4 @@
-# Melancholy Weathers by PIPNIK - Installation/Resources
+# Melancholy Weathers by PIPNIK - Official modpage
 *This is the standard installation guide, the Non-SSS installation guide can be found in the Troubleshooting section below*
 
 *[Youtube](https://www.youtube.com/@PIPNI_K)*
