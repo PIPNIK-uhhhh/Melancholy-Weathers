@@ -40,6 +40,8 @@ Incompatible with:
 2. Make sure that all required addons are installed and enabled, if you're playing Gamma you only need to install DSSO
 3. ES/SSS/BEEFS Shouldn't be at the bottom of your modlist, keep them in their original place, if you're installing on a fresh copy of Vanilla Anomaly - I'm assuming that you know what you're doing
 
+## [Download latest version](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases)
+
 ## Installation
 1. Reinstall `Enhanced Shaders`, ticking ONLY these modules:
   - 01 Enhanced Shaders - PBR
