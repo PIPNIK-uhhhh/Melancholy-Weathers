@@ -1,8 +1,6 @@
 # Melancholy Weathers by PIPNIK - Official modpage
 
-<p align="center">
-  <img src="thumbnail.gif" alt="Melancholy Weathers">
-</p>
+![Thumbnail](thumbnail.gif)
 
 *[Youtube](https://www.youtube.com/@PIPNI_K)*
 
