@@ -29,7 +29,7 @@
 
 ## Compatibility
 Incompatible with:
-- Any other weather addons (Atmospherics, Project Inverno, Mitchikos Weathers, ETC...)
+- Any other weather addons (Atmospherics, Project Inverno, Mitchikos Weathers, etc.)
 - Weather persistence addons
 - Sound addons other than DSSO
 - New levels
@@ -186,7 +186,7 @@ ssfx_hud_hemi <- hands/weapon brightness
 - All use of AI is disclosed in each relevant file as a comment(check gamedata/scripts)
 - Generative LLMs were not used at any point for creation of texture/visual assets
 
-# Melancholy Weathers – Copyright and Licensing
+# Melancholy Weathers – Copyright and license
 
 **Project:** Melancholy Weathers  
 **Author:** PIPNIK  
