@@ -162,23 +162,25 @@ ssfx_hud_hemi <- hands/weapon brightness
 
 # Credits
 
-## Special thanks(No particular order):
-- Sickhowl for writing a huge chunk of scripting for the addon
-- BloodOfSniper for making custom modding tools for my request
-- Huh? for providing modding knowledge and feedback
-- Erandis for feedback, playtesting, cool ideas, Variable Rain SFX
-- UmYeahNo for the initial weather system inspiration, help with scripting
-- KhaosInc for the randomized event occurence scripting + mcm, help with scripting
-- Shrike for the amazing Dark Signal sound addon collection aswell as sound design for Melancholy
-- LVutner & Hippobot for feedback and shader knowledge
-- Oflin for huge amounts of playtesting, providing feedback
+*Melancholy has received many contributions over the long ass period of its development, I am equally thankfull to everybody who decided to help me, either by testing, giving feedback or contributing code*
 
-## Credit also goes to:
-- Priler
-- Babaegg
-- Frosdan
-- SoundTrackJ
-- Ascii1457
+## Special thanks:
+
+- Every single person out of the 900 people who decided to support my project in its early acess phase
+- Sickhowl - contributing a huge amout of LUA code for custom scripting 
+- Shrike - DSSO, basically the entirety of sound design for Melancholy
+- Erandis - feedback, playtesting, Variable Rain SFX
+- UmYeahNo - initial inspiration for the dynamic weather system, help with scripting
+- KhaosInc - author of the dynamic event system, help with scripting
+- Huh? - modding feedback and knowledge
+- BloodOfSniper - making custom modding tools for my request
+- LVutner & Hippobot - feedback and shader knowledge
+- Oflin - playtesting, feedback
+- Priler - help with scripting
+- Babaegg - feedback
+- Frosdan - feedback
+- SoundTrackJ - feedback
+- Ascii1457 - help with scripting, Screen Space Shaders
 
 # Use of AI
 - All use of AI is disclosed in each relevant file as a comment(check gamedata/scripts)
