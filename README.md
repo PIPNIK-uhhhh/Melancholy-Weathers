@@ -23,6 +23,8 @@
 
 # Standard installation guide
 
+*DX11 is the only officialy supported version, Melancholy will work on any modpack that's made ontop of Anomaly, but I wont be providing individual install guides for every possible modpack in existence, only general instructions, aswell as the incompatibilies*
+
 ## Requirements
 - [Enhanced Shaders and Color Grading by KennShade](https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-shaders-and-color-grading-for-151)
 - [Beef's Shader Based NVGs by theRealBeef](https://www.moddb.com/mods/stalker-anomaly/addons/beefs-shader-based-nvgs-v10)
