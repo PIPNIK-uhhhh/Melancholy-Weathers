@@ -93,7 +93,8 @@ Incompatible with:
 9. Open the game console by pressing the tilda key, (~) → type `cfg_load melancholy` and press enter
 
 ## Load order example
-
+*Why does Melancholy have to be on the bottom of my modlist? For example Atmospherics in Gamma sits right below SSS? 
+- Melancholy isn't Atmospherics, it ships weather occurence aswell as event occurence scripting and sound effects, if you want your Melancholy to work properly, place it at the bottom of your modlist, as per the install guide*
 ```
 Somewhere in your modlist:
 - ES
