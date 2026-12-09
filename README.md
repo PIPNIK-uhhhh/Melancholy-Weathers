@@ -34,7 +34,7 @@
 ## Compatibility
 Incompatible with:
 - Any other weather addons (Atmospherics, Project Inverno, Mitchikos Weathers, etc.)
-- Weather persistence addons
+- Weather persistence addons (Melancholy ships its own persistence system)
 - Sound addons other than DSSO
 - New levels
 - Use custom engine forks at your own risk, I can't guarantee compatibility with every single fork out there
