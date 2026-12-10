@@ -162,10 +162,9 @@ ssfx_hud_hemi <- hands/weapon brightness
 
 3. Can I use Melancholy without SSS?
 - Yes, all you need to do is:
-1. Reinstall `Melancholy` and choose all `Non-SSS` options in fomod
+1. Reinstall `Melancholy` and choose all `Non-SSS` options in fomod (partial compatibility)
 2. Reinstall `Beef's NVG` to include ONLY: `Beefs NVG and Beefs NVG ES no SSR modules`
 3. Reinstall `Enhanced Shaders` to include ONLY: `No PBR, Fixed Bloom and Corrected Cubemaps`
-4. Reinstall Melancholy, choosing the `partial compatibility` module
 5. Delete shaders-cache in `ANOMALY/appdata`
 6. Input `cfg_load melancholy` into the console (~)
 
