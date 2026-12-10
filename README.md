@@ -167,8 +167,7 @@ ssfx_hud_hemi <- hands/weapon brightness
 3. Reinstall `Enhanced Shaders` to include ONLY: `No PBR, Fixed Bloom and Corrected Cubemaps`
 4. Reinstall Melancholy, choosing the `partial compatibility` module
 5. Delete shaders-cache in `ANOMALY/appdata`
-6. Skip SSS MCM configs, because obiously you don't have SSS
-7. Input `cfg_load melancholy` into the console (~)
+6. Input `cfg_load melancholy` into the console (~)
 
 # Credits
 
