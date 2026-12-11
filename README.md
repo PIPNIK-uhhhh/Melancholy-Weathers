@@ -54,7 +54,7 @@ Incompatible with:
 2. Reinstall `Beef's NVGs`, ticking ONLY these modules:
   - Beef's NVGs
   - Beef's NVGs - Patch (Only ES No SSR)
-3. Reinstall `Screen Space Shaders`, ticking ONLY these modules: (skip if installing on gamma)
+3. Reinstall `Screen Space Shaders`, ticking ONLY these modules: (Gamma users can skip this part)
   - 00 - MAIN FILE
   - 00 - MAIN FILE (MV)
   - 00 - PATCH - [ Beefs NVGs ]
@@ -84,7 +84,7 @@ Incompatible with:
   - 94 - IMPROVED GLOSS & WET SURFACES
   - 95 - PARALLAX
   - 96 - GLASS
-  - The extras depend on the rest of your install, for Gamma tick 990 and 992
+  - The extras depend on the rest of your setup, choose accordingly
 4. Head into `ANOMALY\appdata\` and delete the `shaders-cache` folder
 5. Download and install DSSO using MO2 (Don't tick no spoops)
 6. Download and install Melancholy Weathers using MO2 (read fomod instructions carefully)
