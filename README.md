@@ -47,14 +47,16 @@ Incompatible with:
 ## [Download latest version](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases)
 
 ## Installation
-1. Reinstall `Enhanced Shaders`, ticking ONLY these modules:
+1. Reinstall `MSIG', ticking ONLY these modules: (if you don't have MSIG - skip this step)
+  - Oleh's Script Utilities and MCM menu (oleh_sound_utils)
+2. Reinstall `Enhanced Shaders`, ticking ONLY these modules:
   - 01 Enhanced Shaders - PBR
   - Optional - Corrected Cubemaps
   - Optional - Fixed Bloom
-2. Reinstall `Beef's NVGs`, ticking ONLY these modules:
+3. Reinstall `Beef's NVGs`, ticking ONLY these modules:
   - Beef's NVGs
   - Beef's NVGs - Patch (Only ES No SSR)
-3. Reinstall `Screen Space Shaders`, ticking ONLY these modules: (Gamma users can skip this part)
+4. Reinstall `Screen Space Shaders`, ticking ONLY these modules: (Gamma users can skip this part)
   - 00 - MAIN FILE
   - 00 - MAIN FILE (MV)
   - 00 - PATCH - [ Beefs NVGs ]
@@ -73,10 +75,11 @@ Incompatible with:
   - 09 - Interactive Grass
   - 10 - Wind
   - 11 - Terrain Upgrade
+  - 12 - Upscalers (DLSS & FSR) [This is up to your preference]
   - 50 - PostProcess - LUT
   - 51 - PostProcess - BLOOM
   - 52 - PostProcess - Motion Blur
-  - 53 - PostProcess - TAA
+  - 53 - PostProcess - TAA [This is up to your preference]
   - 90 - SKY DEBANDING
   - 91 - FLORA FIXES & IMPROVEMENTS
   - 92 - FOG
@@ -88,7 +91,7 @@ Incompatible with:
 4. Head into `ANOMALY\appdata\` and delete the `shaders-cache` folder
 5. Download and install DSSO using MO2 (Don't tick no spoops)
 6. Download and install Melancholy Weathers using MO2 (read fomod instructions carefully)
-7. Launch the game, head into `Mod Configuration Menu`, then into the `SSS` tab, and on ALL tabs press the `default` button, then press `apply`
+7. Launch the game, head into `Mod Configuration Menu`, then into the `SSS` tab, and on ALL tabs press the `default` button, then press `apply`*(Upscaler and TAA tabs are up to your own preference)*
 8. Go to `main menu -> settings -> visual -> weather` -> make sure that weather persistence is disabled (Melancholy ships its own persistence module)
 9. Open the game console by pressing the tilda key, (~) → type `cfg_load melancholy` and press enter
 
