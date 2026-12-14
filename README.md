@@ -190,6 +190,7 @@ ssfx_hud_hemi <- hands/weapon brightness
 - Babaegg - feedback
 - Frosdan - feedback
 - SoundTrackJ - feedback
+- bungling cus hes cool
 - Ascii1457 - help with scripting, Screen Space Shaders
 
 # Use of AI
