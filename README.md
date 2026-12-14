@@ -79,7 +79,7 @@ Incompatible with:
   - 50 - PostProcess - LUT
   - 51 - PostProcess - BLOOM
   - 52 - PostProcess - Motion Blur
-  - 53 - PostProcess - TAA [This is up to your preference]
+  - 53 - PostProcess - TAA [This is up to your preference, BUT I strongly recommend using upscaling over TAA]
   - 90 - SKY DEBANDING
   - 91 - FLORA FIXES & IMPROVEMENTS
   - 92 - FOG
