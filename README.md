@@ -89,7 +89,7 @@ Incompatible with:
   - The extras depend on the rest of your setup, choose accordingly
 5. Head into `ANOMALY\appdata\` and delete the `shaders-cache` folder
 6. Download and install [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) using MO2 (Don't tick no spoops)
-7. Download and install Melancholy Weathers using MO2 (read fomod instructions carefully)
+7. Download and install [Melancholy Weathers](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases) using MO2 (read fomod instructions carefully)
 8. Launch the game, head into `Mod Configuration Menu`, then into the `SSS` tab, and on ALL tabs press the `default` button, then press `apply`*(Upscaler and TAA tabs are up to your own preference)*
 9. Go to `main menu -> settings -> visual -> weather` -> make sure that weather persistence is disabled (Melancholy ships its own persistence module)
 10. Open the game console by pressing the tilda key, (~) → type `cfg_load melancholy` and press enter
