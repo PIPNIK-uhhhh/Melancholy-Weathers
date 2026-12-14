@@ -28,7 +28,7 @@
 ## Requirements
 - [Enhanced Shaders and Color Grading by KennShade](https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-shaders-and-color-grading-for-151)
 - [Beef's Shader Based NVGs by theRealBeef](https://www.moddb.com/mods/stalker-anomaly/addons/beefs-shader-based-nvgs-v10)
-- [Screen Space Shaders by Ascii1457](https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders) [Please refer to the install instructions on the SSS modpage for the initial install, then check your modules against my install guide]
+- [Screen Space Shaders by Ascii1457](https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders) *[Please refer to the install instructions on the SSS modpage for the initial install, then check your modules against my install guide]*
 - [Dark Signal Soundscape Overhaul ***[Melancholy Edition]*** by Shrike](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition)
 
 ## Compatibility
@@ -56,7 +56,7 @@ Incompatible with:
 3. Reinstall `Beef's NVGs`, ticking ONLY these modules:
   - Beef's NVGs
   - Beef's NVGs - Patch (Only ES No SSR)
-4. Reinstall `Screen Space Shaders`, ticking ONLY these modules: [Please refer to the install instructions on the SSS modpage for the initial install, then check your modules against my install guide]
+4. Reinstall `Screen Space Shaders`, ticking ONLY these modules: *[Please refer to the install instructions on the SSS modpage for the initial install, then check your modules against my install guide]*
   - 00 - MAIN FILE
   - 00 - MAIN FILE (MV)
   - 00 - PATCH - [ Beefs NVGs ]
