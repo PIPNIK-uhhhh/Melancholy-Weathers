@@ -1,4 +1,4 @@
-# Melancholy Weathers by PIPNIK - Official modpage
+# Melancholy Weathers by PIPNIK - Official modpage (SSS24)
 
 ![Thumbnail](thumbnail.gif)
 
@@ -47,7 +47,7 @@ Incompatible with:
 ## [Download latest version](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases)
 
 ## Installation
-1. Reinstall `MSIG', ticking ONLY these modules: (if you don't have MSIG - skip this step)
+1. Reinstall `MSIG`, ticking ONLY these modules: (if you don't have MSIG - skip this step)
   - Oleh's Script Utilities and MCM menu (oleh_sound_utils)
 2. Reinstall `Enhanced Shaders`, ticking ONLY these modules:
   - 01 Enhanced Shaders - PBR
