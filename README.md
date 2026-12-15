@@ -74,11 +74,11 @@ Incompatible with:
   - 09 - Interactive Grass
   - 10 - Wind
   - 11 - Terrain Upgrade
-  - 12 - Upscalers (DLSS & FSR) [This is up to your preference]
+  - 12 - Upscalers (DLSS & FSR)
   - 50 - PostProcess - LUT
   - 51 - PostProcess - BLOOM
   - 52 - PostProcess - Motion Blur
-  - 53 - PostProcess - TAA [This is up to your preference, BUT I strongly recommend using upscaling over TAA]
+  - 53 - PostProcess - TAA 
   - 90 - SKY DEBANDING
   - 91 - FLORA FIXES & IMPROVEMENTS
   - 92 - FOG
@@ -87,6 +87,7 @@ Incompatible with:
   - 95 - PARALLAX
   - 96 - GLASS
   - The extras depend on the rest of your setup, choose accordingly
+  - I strongly recommend using upscaling over TAA, but it's up to you and your system
 5. Head into `ANOMALY\appdata\` and delete the `shaders-cache` folder
 6. Download and install [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) using MO2 (Don't tick no spoops)
 7. Download and install [Melancholy Weathers](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases) using MO2 (read fomod instructions carefully)
