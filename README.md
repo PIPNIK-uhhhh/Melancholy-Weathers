@@ -4,12 +4,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-PIPNI__K-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@PIPNI_K)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_me-13C3FF?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/pipnik)
-
-*[Youtube](https://www.youtube.com/@PIPNI_K)*
-
-*[Ko-fi](https://ko-fi.com/pipnik)*
-
-*Contact through discord: @pipni.k_*
+![Discord](https://img.shields.io/badge/Discord-%40pipni.k_-5865F2?style=flat&logo=discord&logoColor=white)
 
 ## Features
 - Over 470 exclusive, handmade skyboxes - rendered using gamedev software (Terragen)
