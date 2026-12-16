@@ -29,7 +29,7 @@
 - [Enhanced Shaders and Color Grading by KennShade](https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-shaders-and-color-grading-for-151)
 - [Beef's Shader Based NVGs by theRealBeef](https://www.moddb.com/mods/stalker-anomaly/addons/beefs-shader-based-nvgs-v10)
 - [Screen Space Shaders by Ascii1457](https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders) *[Please refer to the install instructions on the SSS modpage for the initial install, then check your modules against my install guide]*
-- [Dark Signal Soundscape Overhaul ***[Melancholy Edition]*** by Shrike](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition)
+- [Dark Signal Soundscape Overhaul ***[Melancholy Edition]*** by Shrike](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) (don't tick `no spoops`)
 
 ## Melancholy Weathers is NOT compatible with:
 - NPCs Die in Emissions for Real
@@ -99,7 +99,7 @@
   - The extras depend on the rest of your setup, choose accordingly
   - I strongly recommend using upscaling over TAA, but it's up to you and your system
 4. Head into `ANOMALY\appdata\` and delete the `shaders-cache` folder
-5. Download and install [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) using MO2 (Don't tick no spoops)
+5. Download and install [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) using MO2 (don't tick `no spoops`)
 6. Download and install [Melancholy Weathers](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases) using MO2 (read fomod instructions carefully)
 7. Launch the game, head into `Mod Configuration Menu`, then into the `SSS` tab, and on ALL tabs press the `default` button, then press `apply`*(Upscaler and TAA tabs are up to your own preference)*
 8. Go to `main menu -> settings -> visual -> weather` -> make sure that weather persistence is disabled (Melancholy ships its own persistence module)
