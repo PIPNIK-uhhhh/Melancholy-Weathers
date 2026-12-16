@@ -21,9 +21,11 @@
 
 *Below you can find the standard installation guide, the Non-SSS installation guide can be found in the Troubleshooting section*
 
-# Standard installation guide
+# Standard installation guide 
 
-*DX11 is the only officially supported platform(it doesn't mean that the addon won't work on DX8 if you know what you're doing), Melancholy will work on any modpack that's made ontop of Anomaly(for example gamma), but I won't be providing individual install guides for every possible modpack in existence, only general instructions, aswell as the incompatibilies*
+*Melancholy Weathers is a standalone weather addon, meaning it's not compatible with any other weather addons, for example Atmospherics*
+*DX11 is the only officially supported platform(it doesn't mean that the addon won't work on DX8 if you know what you're doing)
+*Melancholy will work on any modpack that's made ontop of Anomaly(for example Gamma), but I won't be providing individual install guides for every single modpack in existence, only general instructions, aswell as the incompatibilies*
 
 ## Requirements
 - [Enhanced Shaders and Color Grading by KennShade](https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-shaders-and-color-grading-for-151)
@@ -33,6 +35,7 @@
 
 ## Compatibility
 Incompatible with:
+- MSIG - Oleh's Miscellaneous Sound Improvements `(Gamma users need to update to hotfix 2b.1 and disable this addon, but keep Oleh's Sounds MCM Menu and Utilities enabled)`
 - Any other weather addons `(Atmospherics, Project Inverno, Mitchikos Weathers, etc.)`
 - Weather persistence addons `(Melancholy ships its own persistence system)`
 - Soundscape addons other than [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) `(Addons that don't overwrite or replace any sound effects and simply add more are fine)`
@@ -40,14 +43,16 @@ Incompatible with:
 - Use custom engine forks at your own risk, I can't guarantee compatibility with every single fork out there
 
 ## Preparations
-1. Make sure that you don't have any incompatible addons currently enabled in your modlist
-2. ES/SSS/BEEFS Shouldn't be at the bottom of your modlist, keep them in their original place, if you're installing on a fresh copy of Vanilla Anomaly - I'm assuming that you know what you're doing
+1. ***Gamma users need to update to hotfix 2b.1 and disable MSIG - Oleh's Miscellaneous Sound Improvements addon, but keep Oleh's Sounds MCM Menu and Utilities enabled***
+2. Make sure that you don't have any incompatible addons currently enabled in your modlist
+3. ES/SSS/BEEFS Shouldn't be at the bottom of your modlist, keep them in their original place, if you're installing on a fresh copy of Vanilla Anomaly - I'm assuming that you know what you're doing
+
 
 ## [Download latest version](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases)
 
 ## Installation
-1. Reinstall `MSIG`(Oleh's Miscellaneous Sound Improvements), ticking ONLY these modules: (if you don't have MSIG - skip this step)
-  - Oleh's Script Utilities and MCM menu (oleh_sound_utils)
+
+1. ***Gamma users need to update to hotfix 2b.1 and disable MSIG - Oleh's Miscellaneous Sound Improvements addon, but keep Oleh's Sounds MCM Menu and Utilities enabled***
 2. Reinstall `Enhanced Shaders`, ticking ONLY these modules:
   - 01 Enhanced Shaders - PBR
   - Optional - Corrected Cubemaps
