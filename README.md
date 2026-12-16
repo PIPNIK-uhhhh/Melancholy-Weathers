@@ -1,3 +1,6 @@
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@PIPNI_K)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-13C3FF?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/pipnik)
+
 # Melancholy Weathers by PIPNIK - Official modpage (SSS24)
 
 ![Thumbnail](thumbnail.gif)
