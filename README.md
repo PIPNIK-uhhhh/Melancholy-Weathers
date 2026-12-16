@@ -33,32 +33,38 @@
 
 ## Compatibility
 Incompatible with:
-- MSIG - Oleh's Miscellaneous Sound Improvements `(Gamma users need to update Gamma to hotfix 2b.1 [December 16th] and disable this addon, but keep Oleh's Sounds MCM Menu and Utilities enabled)`
-- Any other weather addons `(Atmospherics, Project Inverno, Mitchikos Weathers, etc.)`
-- Weather persistence addons `(Melancholy ships its own persistence system)`
-- Soundscape addons other than [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) `(Addons that don't overwrite or replace any sound effects and simply add more are fine)`
+- NPCs Die in Emissions for Real
+- MSIG (Oleh's Miscellaneous Sound Improvements)
+- Any other weather addons 
+- Persistent weather (Melancholy ships it's own persistence system)
+- Sound overhaul addons other than [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) (Addons that don't overwrite or replace any sound effects and simply add more are fine)
 - New levels
 - Use custom engine forks at your own risk, I can't guarantee compatibility with every single fork out there
 
 ## Preparations
-1. ***Gamma users need to update Gamma to hotfix 2b.1 [December 16th] and disable MSIG - Oleh's Miscellaneous Sound Improvements addon, but keep Oleh's Sounds MCM Menu and Utilities enabled***
-2. Make sure that you don't have any incompatible addons currently enabled in your modlist
-3. ES/SSS/BEEFS Shouldn't be at the bottom of your modlist, keep them in their original place, if you're installing on a fresh copy of Vanilla Anomaly - I'm assuming that you know what you're doing
+1. Make sure that you don't have any incompatible addons currently enabled in your modlist
+2. ES/SSS/BEEFS Shouldn't be at the bottom of your modlist, keep them in their original place, if you're installing on a fresh copy of Vanilla Anomaly - I'm assuming that you know what you're doing
 
+## Notice for Gamma users
+
+***Gamma users need to update Gamma to hotfix 2b.1 [December 16th], after doing so disable the following addons in your modlist:***
+- Atmospherics
+- NPCs Die in Emissions for Real
+- MSIG - Oleh's Miscellaneous Sound Improvements (but keep Oleh's Sounds MCM Menu and Utilities enabled)
+***Then proceed with the installation guide below***
 
 ## [Download latest version](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases)
 
 ## Installation
 
-1. ***Gamma users need to update Gamma to hotfix 2b.1 [December 16th] and disable MSIG - Oleh's Miscellaneous Sound Improvements addon, but keep Oleh's Sounds MCM Menu and Utilities enabled***
-2. Reinstall `Enhanced Shaders`, ticking ONLY these modules:
+1. Reinstall `Enhanced Shaders`, ticking ONLY these modules:
   - 01 Enhanced Shaders - PBR
   - Optional - Corrected Cubemaps
   - Optional - Fixed Bloom
-3. Reinstall `Beef's NVGs`, ticking ONLY these modules:
+2. Reinstall `Beef's NVGs`, ticking ONLY these modules:
   - Beef's NVGs
   - Beef's NVGs - Patch (Only ES No SSR)
-4. Reinstall `Screen Space Shaders`, ticking ONLY these modules: *[Please refer to the install instructions on the SSS modpage for the initial install, then check your modules against my install guide]*
+3. Reinstall `Screen Space Shaders`, ticking ONLY these modules: *[Please refer to the install instructions on the SSS modpage for the initial install, then check your modules against my install guide]*
   - 00 - MAIN FILE
   - 00 - MAIN FILE (MV)
   - 00 - PATCH - [ Beefs NVGs ]
@@ -91,12 +97,12 @@ Incompatible with:
   - 96 - GLASS
   - The extras depend on the rest of your setup, choose accordingly
   - I strongly recommend using upscaling over TAA, but it's up to you and your system
-5. Head into `ANOMALY\appdata\` and delete the `shaders-cache` folder
-6. Download and install [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) using MO2 (Don't tick no spoops)
-7. Download and install [Melancholy Weathers](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases) using MO2 (read fomod instructions carefully)
-8. Launch the game, head into `Mod Configuration Menu`, then into the `SSS` tab, and on ALL tabs press the `default` button, then press `apply`*(Upscaler and TAA tabs are up to your own preference)*
-9. Go to `main menu -> settings -> visual -> weather` -> make sure that weather persistence is disabled (Melancholy ships its own persistence module)
-10. Open the game console by pressing the tilda key, (~) → type `cfg_load melancholy` and press enter
+4. Head into `ANOMALY\appdata\` and delete the `shaders-cache` folder
+5. Download and install [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) using MO2 (Don't tick no spoops)
+6. Download and install [Melancholy Weathers](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases) using MO2 (read fomod instructions carefully)
+7. Launch the game, head into `Mod Configuration Menu`, then into the `SSS` tab, and on ALL tabs press the `default` button, then press `apply`*(Upscaler and TAA tabs are up to your own preference)*
+8. Go to `main menu -> settings -> visual -> weather` -> make sure that weather persistence is disabled (Melancholy ships its own persistence module)
+9. Open the game console by pressing the tilda key, (~) → type `cfg_load melancholy` and press enter
 
 ## Load order example
 *Why does Melancholy have to be on the bottom of my modlist? For example Atmospherics in Gamma sits right below SSS?*
