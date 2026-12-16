@@ -33,7 +33,7 @@
 
 ## Compatibility
 Incompatible with:
-- MSIG - Oleh's Miscellaneous Sound Improvements `(Gamma users need to update to hotfix 2b.1 [December 16th] and disable this addon, but keep Oleh's Sounds MCM Menu and Utilities enabled)`
+- MSIG - Oleh's Miscellaneous Sound Improvements `(Gamma users need to update Gamma to hotfix 2b.1 [December 16th] and disable this addon, but keep Oleh's Sounds MCM Menu and Utilities enabled)`
 - Any other weather addons `(Atmospherics, Project Inverno, Mitchikos Weathers, etc.)`
 - Weather persistence addons `(Melancholy ships its own persistence system)`
 - Soundscape addons other than [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) `(Addons that don't overwrite or replace any sound effects and simply add more are fine)`
@@ -41,7 +41,7 @@ Incompatible with:
 - Use custom engine forks at your own risk, I can't guarantee compatibility with every single fork out there
 
 ## Preparations
-1. ***Gamma users need to update to hotfix 2b.1 [December 16th] and disable MSIG - Oleh's Miscellaneous Sound Improvements addon, but keep Oleh's Sounds MCM Menu and Utilities enabled***
+1. ***Gamma users need to update Gamma to hotfix 2b.1 [December 16th] and disable MSIG - Oleh's Miscellaneous Sound Improvements addon, but keep Oleh's Sounds MCM Menu and Utilities enabled***
 2. Make sure that you don't have any incompatible addons currently enabled in your modlist
 3. ES/SSS/BEEFS Shouldn't be at the bottom of your modlist, keep them in their original place, if you're installing on a fresh copy of Vanilla Anomaly - I'm assuming that you know what you're doing
 
@@ -50,7 +50,7 @@ Incompatible with:
 
 ## Installation
 
-1. ***Gamma users need to update to hotfix 2b.1 [December 16th] and disable MSIG - Oleh's Miscellaneous Sound Improvements addon, but keep Oleh's Sounds MCM Menu and Utilities enabled***
+1. ***Gamma users need to update Gamma to hotfix 2b.1 [December 16th] and disable MSIG - Oleh's Miscellaneous Sound Improvements addon, but keep Oleh's Sounds MCM Menu and Utilities enabled***
 2. Reinstall `Enhanced Shaders`, ticking ONLY these modules:
   - 01 Enhanced Shaders - PBR
   - Optional - Corrected Cubemaps
