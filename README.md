@@ -31,8 +31,7 @@
 - [Screen Space Shaders by Ascii1457](https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders) *[Please refer to the install instructions on the SSS modpage for the initial install, then check your modules against my install guide]*
 - [Dark Signal Soundscape Overhaul ***[Melancholy Edition]*** by Shrike](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition)
 
-## Compatibility
-Incompatible with:
+## Melancholy Weathers is NOT compatible with:
 - NPCs Die in Emissions for Real
 - MSIG (Oleh's Miscellaneous Sound Improvements)
 - Any other weather addons 
@@ -45,7 +44,7 @@ Incompatible with:
 1. Make sure that you don't have any incompatible addons currently enabled in your modlist
 2. ES/SSS/BEEFS Shouldn't be at the bottom of your modlist, keep them in their original place, if you're installing on a fresh copy of Vanilla Anomaly - I'm assuming that you know what you're doing
 
-## Notice for Gamma users
+## Notice for Gamma users:
 
 ***Gamma users need to update Gamma to hotfix 2b.1 [December 16th], after doing so disable the following addons in your modlist:***
 - Atmospherics
