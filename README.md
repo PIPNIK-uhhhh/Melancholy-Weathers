@@ -46,7 +46,7 @@
 
 ## Notice for Gamma users:
 
-### ***Gamma users need to update Gamma to the latest hotfix AS IN [December 16th 2026] (if you updated/installed gamma on the 16th you're fine, if not you need to update, after doing so disable the following addons in your modlist:***
+### ***Gamma users need to update Gamma to the latest hotfix as in [December 16th 2026] (if you updated/installed gamma on the 16th you're fine, if before that then update. After doing so disable the following addons in your modlist:***
 
 - Atmospherics
 - NPCs Die in Emissions for Real
