@@ -50,7 +50,7 @@
 
 - Atmospherics
 - NPCs Die in Emissions for Real
-- MSIG - Oleh's Miscellaneous Sound Improvements (but keep Oleh's Sounds MCM Menu and Utilities enabled)
+- MSIG - Oleh's Miscellaneous Sound Improvements ***(but keep Oleh's Sounds MCM Menu and Utilities enabled)***
 
 ### ***Then proceed with the installation guide below***
 
