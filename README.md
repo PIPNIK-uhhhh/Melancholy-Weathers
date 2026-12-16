@@ -47,10 +47,12 @@
 ## Notice for Gamma users:
 
 ***Gamma users need to update Gamma to hotfix 2b.1 [December 16th], after doing so disable the following addons in your modlist:***
+
 - Atmospherics
 - NPCs Die in Emissions for Real
 - MSIG - Oleh's Miscellaneous Sound Improvements (but keep Oleh's Sounds MCM Menu and Utilities enabled)
-***Then proceed with the installation guide below***
+
+### ***Then proceed with the installation guide below***
 
 ## [Download latest version](https://github.com/PIPNIK-uhhhh/Melancholy-Weathers/releases)
 
