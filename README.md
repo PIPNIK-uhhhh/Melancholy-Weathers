@@ -38,6 +38,7 @@
 - Persistent weather and W.P.W.M. (Melancholy ships it's own persistence system)
 - Sound overhaul addons other than [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) (Addons that don't overwrite or replace any sound effects and simply add more are fine)
 - New levels
+- Sleep timelapse
 - Use custom engine forks at your own risk, I can't guarantee compatibility with every single fork out there
 
 ## Preparations
