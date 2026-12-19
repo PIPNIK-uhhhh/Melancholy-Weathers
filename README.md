@@ -117,7 +117,7 @@ Somewhere in your modlist:
 - BEEFS
 - SSS
 At the bottom of your modlist:
-- DSSO
+- Dark_Signal_Soundscape_Overhaul_Melancholy
 - Melancholy Weathers
 ```
 
