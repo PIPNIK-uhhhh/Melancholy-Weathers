@@ -98,6 +98,7 @@
   - 95 - PARALLAX
   - 96 - GLASS
   - The extras depend on the rest of your setup, choose accordingly
+  - Grass instancing depends on the rest of your setup and your exes, choose accordingly
   - I strongly recommend using upscaling over TAA, but it's up to you and your system
 4. Head into `ANOMALY\appdata\` and delete the `shaders-cache` folder
 5. Download and install [Dark Signal Soundscape Overhaul ***[Melancholy Edition]***](https://www.moddb.com/mods/stalker-anomaly/addons/dark-signal-soundscape-overhaul-melancholy-edition) using MO2 (don't tick `no spoops`)
