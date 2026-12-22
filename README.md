@@ -20,7 +20,7 @@
 *Below you can find the standard installation guide, the Non-SSS installation guide can be found in the Troubleshooting section*
 
 # Standard installation guide 
-## [Alternative video instllation guide by Venoxium](https://youtu.be/kohYAPm2U0g)
+## [Alternative video installation guide by Venoxium](https://youtu.be/kohYAPm2U0g)
 
 - *Melancholy Weathers is a standalone weather addon, meaning it's not compatible with any other weather addons, like for example Atmospherics*
 - *DX11 is the only officially supported platform (it doesn't mean that the addon won't work on DX8 if you know what you're doing)*
